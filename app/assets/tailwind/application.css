@@ -150,15 +150,15 @@
 }
 
 @utility text-h3-playfair-mobile {
-  font-size: 20px;
-  line-height: 1.4;
-  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.1;
+  font-weight: 300 !important;
 }
 
 @utility text-h3-playfair-desktop {
-  font-size: 24px;
-  line-height: 1.4;
-  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.3;
+  font-weight: 300 !important;
 }
 
 @utility text-h3-playfair-semibold-mobile {
@@ -188,13 +188,13 @@
 /* Headings PolySans */
 @utility text-h1-polysans-mobile {
   font-size: 32px;
-  line-height: 1.2;
+  line-height: 1;
   font-weight: 700;
 }
 
 @utility text-h1-polysans-desktop {
   font-size: 48px;
-  line-height: 1.2;
+  line-height: 1.1;
   font-weight: 700;
 }
   
@@ -223,14 +223,14 @@
 }
 
 @utility text-h3-polysans-bulky-mobile {
-  font-size: 20px;
-  line-height: 1.4;
+  font-size: 16px;
+  line-height: 1.1;
   font-weight: 800;
 }
 
 @utility text-h3-polysans-bulky-desktop {
-  font-size: 24px;
-  line-height: 1.4;
+  font-size: 20px;
+  line-height: 1.1;
   font-weight: 800;
 }
 

@@ -51,6 +51,7 @@ module.exports = {
         'xl': '32px',
         '2xl': '48px',
         '3xl': '64px',
+        '4xl': '80px',
         'section-desktop': '80px',
         'section-mobile': '48px',
       },

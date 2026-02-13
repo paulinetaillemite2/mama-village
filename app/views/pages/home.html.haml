@@ -1,3 +1,21 @@
 .min-h-screen.bg-background
   = render "shared/hero_section"
+  
+  / Section statistique
+  %section.bg-background.pt-16.md:pt-24
+    .max-w-4xl.mx-auto.px-lg
+      .flex.flex-col.items-center.text-center
+        / Titre statistique
+        %h2.font-polysans.text-h1-polysans-mobile.md:text-h1-polysans-desktop.text-deep-mocha.mb-6
+          65% des jeunes mamans se sentent seules.
+        
+        / Texte explicatif
+        %p.font-playfair.text-h3-playfair-mobile.md:text-h3-playfair-desktop.text-black
+          L'isolement du 
+          %span.font-polysans.text-h3-polysans-bulky-mobile.md:text-h3-polysans-bulky-desktop post-partum
+          %span  est une réalité pour des milliers de parents. Il ne devrait pas être synonyme d'isolement. Ensemble, vivons-le autrement.
+  
+  = render "shared/trustpilot_section"
+  
+  = render "shared/community_section"
 

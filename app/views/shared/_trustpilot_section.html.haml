@@ -1,0 +1,18 @@
+/ Section Trustpilot
+%section.bg-background
+  .max-w-4xl.mx-auto.px-lg.md:py-16.py-8
+    .flex.flex-col.md:flex-row.items-center.justify-center.md:gap-8.gap-4
+      / Image Trustpilot (à gauche)
+      .flex-shrink-0
+        = image_tag "image.png", alt: "Trustpilot 5 étoiles", class: "w-[244px] h-[88px] aspect-[61/22]"
+      
+      / Textes (à droite)
+      .flex.flex-col.md:mt-10.items-center.md:items-start.text-center.md:text-left
+        / Texte "Déjà 250+ parents inscrits"
+        %p.font-polysans.text-body-large-mobile.md:text-body-large-desktop.text-deep-mocha
+          ✨ Déjà 250+ parents inscrits à Paris
+        
+        / Texte badges
+        %p.font-polysans.text-body-standard-mobile.md:text-body-standard-desktop.text-deep-mocha
+          ✅ Gratuit - 📍 Paris - 💜 Bienveillant
+

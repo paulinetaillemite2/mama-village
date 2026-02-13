@@ -1,44 +1,114 @@
 # 🤱 MamaVillage
 
-**Plateforme d'entraide locale pour jeunes parents**
-
-MamaVillage est une application web qui connecte les parents près de chez eux pour créer un réseau d'entraide bienveillant. Projet développé dans le cadre d'un RNCP 6 avec une itération vers un RNCP 7.
+**Le réseau social géolocalisé qui connecte les jeunes parents d'un même quartier pour briser l'isolement du post-partum et créer un village d'entraide local.**
 
 ---
 
-## 🎯 Concept
+## 🎯 Le Projet
 
-**65% des jeunes mamans se sentent seules.**  
-L'isolement du post-partum est une réalité pour des milliers de parents. Il ne devrait pas être synonyme d'isolement. Ensemble, vivons-le autrement.
+### Le Problème
 
-MamaVillage, c'est :
-- 👥 **Connexion locale** : rencontre des parents de ton quartier
-- 💬 **Messagerie** : échange et partage d'expériences
-- 🤝 **Entraide** : demandes d'aide et soutien mutuel
-- 🎉 **Événements** : rencontres IRL et activités de groupe
-- 👨‍⚕️ **Professionnels** : annuaire de professionnels bienveillants
-- 📚 **Ressources** : articles et conseils
+- **65% des jeunes mamans se sentent seules** après l'accouchement
+- 10-20% développent une dépression post-partum
+- Perte du réseau social pendant le congé maternité
+- Difficulté à demander de l'aide (tabou, culpabilité)
+- Le "village pour élever un enfant" n'existe plus
+
+### La Solution
+
+MamaVillage est une application web qui permet de :
+
+- 🗺️ **Trouver des parents près de chez toi** (géolocalisation précise)
+- 💬 **Échanger via messagerie** et groupes de discussion
+- 🤝 **S'entraider concrètement** (garde d'enfant, prêt de matériel, covoiturage)
+- 📅 **Se rencontrer IRL** (événements de quartier, sorties)
+- 🆘 **Trouver du soutien** en cas de coup de blues (SOS, cercle de confiance)
+- 👨‍⚕️ **Trouver des professionnels** de confiance (annuaire avec charte de bienveillance)
+- 📚 **S'informer** via ressources et articles validés
 
 ---
 
-## 📁 Structure du projet
+## 👥 Personas
 
-```
-mama_village/
-├── docs/                          # 📚 Documentation
-│   ├── MamaVillage_Pitch.md      # Pitch et fonctionnalités
-│   ├── Fonctionnalites.md        # MVP vs RNCP 7
-│   ├── Personas.md               # Emma, Léa, Sarah
-│   ├── User_Journey.md           # Parcours utilisateurs
-│   ├── Wireframe_Homepage.md     # Wireframe
-│   ├── Design_Tokens.md          # Design system (MD)
-│   ├── design_tokens.json        # Design system (JSON)
-│   └── Inventaire_Composants.md  # Liste des composants
-├── app/                          # 🚀 Application Rails
-├── config/                       # Configuration
-├── db/                           # Base de données
-└── README.md                     # Ce fichier
-```
+Le projet s'adresse à trois profils principaux :
+
+### Emma, 29 ans - Jeune maman isolée
+Première grossesse, bébé de 3 semaines, se sent seule dans le 11ème arrondissement. Besoin de rencontrer d'autres mamans proches et de créer un réseau de soutien local.
+
+### Léa, 32 ans - Maman expérimentée et bienveillante
+Maman de deux enfants (3 ans et 8 mois), veut aider et créer une communauté locale. Recherche à transmettre son expérience et organiser l'entraide.
+
+### Sarah, 26 ans - Maman solo en situation précaire
+Mère célibataire d'un enfant de 5 mois, besoin urgent d'aide matérielle et de soutien sans jugement. Recherche un réseau bienveillant et accessible.
+
+*Détails complets dans [`docs/Personas.md`](docs/Personas.md)*
+
+---
+
+## 🚀 Fonctionnalités Principales
+
+### 1. Authentification & Profils
+- Inscription/Connexion (email/mot de passe)
+- Profil utilisateur complet (photo, adresse, géolocalisation, date d'accouchement, âge des enfants, centres d'intérêt, disponibilités)
+- Paramètres de confidentialité
+
+### 2. Géolocalisation & Découverte
+- Carte interactive avec visualisation des parents dans le rayon
+- Filtres multiples (distance, âge des enfants, centres d'intérêt, disponibilités)
+- Bascule vue carte / vue liste
+- Recherche par arrondissement/quartier
+
+### 3. Messagerie & Communication
+- Chat privé 1-to-1 en temps réel
+- Groupes de discussion par quartier, âge des enfants, thématiques
+- Upload de photos dans le chat
+- Notifications push instantanées
+
+### 4. Événements Locaux
+- Création d'événements (titre, description, date/heure, lieu)
+- Liste des événements à proximité avec filtres
+- Inscription aux événements
+- Commentaires et discussions sur l'événement
+
+### 5. Système d'Entraide
+- **Demandes d'aide** : poster une demande (garde, prêt matériel, covoiturage, courses, écoute)
+- **Offres d'aide** : proposer son aide proactivement
+- **Prêt de matériel** : catalogue du matériel prêtable (puériculture, vêtements, jouets, livres)
+- Système de validation et remerciements
+
+### 6. SOS & Cercle de Confiance
+- Bouton "J'ai besoin d'aide maintenant" bien visible
+- Cercle de confiance (sélection de parents de confiance)
+- Ligne d'écoute avec personnes formées
+- Notification prioritaire en cas de SOS
+
+### 7. Annuaire de Professionnels
+- Liste géolocalisée de professionnels (psychologues périnataux, sages-femmes, consultantes en lactation, doulas, ostéopathes pédiatriques)
+- Fiches détaillées (tarifs, spécialités, disponibilités)
+- Système d'avis
+- Badge "Charte de bienveillance signée"
+- Prise de contact direct
+
+### 8. Ressources & Informations
+- Bibliothèque d'articles validés (dépression post-partum, allaitement, sommeil, pleurs, charge mentale, retour au travail)
+- Forum communautaire (discussions par thématiques, questions/réponses)
+- Numéros d'urgence accessibles en 1 clic
+
+### 9. Intelligence Artificielle
+- Matching intelligent (algorithme suggérant parents ultra-compatibles)
+- Recommandations d'événements personnalisées
+- Détection de signaux de détresse (analyse du langage)
+- Modération automatique
+- Chatbot d'aide
+
+### 10. Sécurité & Modération
+- Validation email obligatoire
+- Vérification d'identité optionnelle (badge "profil vérifié")
+- Signalement utilisateur/contenu
+- Blocage utilisateur
+- Modération humaine bienveillante
+
+*Liste complète des fonctionnalités dans [`docs/Fonctionnalites.md`](docs/Fonctionnalites.md)*
 
 ---
 
@@ -47,7 +117,9 @@ mama_village/
 ### Backend
 - **Ruby** 3.3.6
 - **Rails** 7.2.2
-- **PostgreSQL** (base de données + PostGIS pour géolocalisation)
+- **PostgreSQL** + **PostGIS** (géolocalisation)
+- **ActionCable** (messagerie en temps réel)
+- **Geocoder** (géocodage)
 
 ### Frontend
 - **HAML** (templating)
@@ -56,88 +128,57 @@ mama_village/
 
 ### Design
 - **Figma** (maquettes et design system)
-- Typographies : **Playfair Display** + **PolySans Qonto**
-- Palette : Sky Reflection, Lime Cream, Deep Mocha, etc.
+- **Playfair Display** (typographie serif)
+- **PolySans Qonto** (typographie sans-serif)
+- Palette de couleurs : Sky Reflection, Lime Cream, Deep Mocha, Blush, Crimson Carrot, Tea Green, Tan
 
 ---
 
-## 🚀 Installation
+## 📐 Design System
 
-### Prérequis
-- Ruby 3.3.6
-- PostgreSQL (à installer)
-- Node.js 24+
+Le design system complet est disponible dans :
 
-### Installation
+- **Design Tokens** : [`docs/Design_Tokens.md`](docs/Design_Tokens.md) et [`docs/design_tokens.json`](docs/design_tokens.json)
+- **Inventaire des Composants** : [`docs/Inventaire_Composants.md`](docs/Inventaire_Composants.md)
+- **Wireframes** : disponibles dans Figma
+- **Maquettes haute fidélité** : disponibles dans Figma
 
-```bash
-# 1. Cloner le repo
-git clone https://github.com/paulinetaillemite2/mama-village.git
-cd mama_village
-
-# 2. Installer les dépendances
-bundle install
-
-# 3. Installer PostgreSQL (si pas encore fait)
-brew install postgresql@16
-brew services start postgresql@16
-
-# 4. Créer les bases de données
-rails db:create
-
-# 5. Lancer le serveur
-bin/dev
-```
-
-L'application sera accessible sur `http://localhost:3000`
+*Les liens Figma et captures d'écran seront ajoutés prochainement.*
 
 ---
 
-## 📚 Documentation
+## 📚 Documentation Complète
 
 Toute la documentation du projet est dans le dossier `/docs` :
-- **Conception** : Pitch, Personas, User Journey, Wireframes
-- **Design System** : Design Tokens, Inventaire des Composants
+
+- **Pitch & Fonctionnalités** : [`docs/MamaVillage_Pitch.md`](docs/MamaVillage_Pitch.md)
+- **Personas** : [`docs/Personas.md`](docs/Personas.md)
+- **User Journey** : [`docs/User_Journey.md`](docs/User_Journey.md)
+- **Fonctionnalités** : [`docs/Fonctionnalites.md`](docs/Fonctionnalites.md)
+- **Design Tokens** : [`docs/Design_Tokens.md`](docs/Design_Tokens.md) et [`docs/design_tokens.json`](docs/design_tokens.json)
+- **Composants** : [`docs/Inventaire_Composants.md`](docs/Inventaire_Composants.md)
 
 ---
 
-## 🎯 Roadmap
+## 🎯 Objectifs du Projet
 
-### ✅ Phase 1 : Conception (complétée)
-- [x] Pitch et définition du projet
-- [x] Personas et user journey  
-- [x] Wireframes
-- [x] Design system et tokens
-- [x] Setup Rails + Tailwind + HAML
+MamaVillage vise à :
 
-### 🔄 Phase 2 : MVP (RNCP 6) - en cours
-- [ ] Configurer Tailwind avec Design Tokens
-- [ ] Créer la page Design System
-- [ ] Authentification (Devise)
-- [ ] Profils utilisateurs
-- [ ] Géolocalisation et recherche
-- [ ] Messagerie (ActionCable)
-- [ ] Événements locaux
-- [ ] Annuaire professionnels
-
-### 🎯 Phase 3 : Évolution (RNCP 7)
-- [ ] Demandes d'aide avancées
-- [ ] Système de notation
-- [ ] Recommandations IA
-- [ ] Modération automatique
-- [ ] Analytics avancées
+- **Réduire l'isolement** des jeunes parents en créant des connexions locales authentiques
+- **Faciliter l'entraide** concrète entre parents d'un même quartier
+- **Orienter vers des professionnels** de confiance et bienveillants
+- **Créer un réseau de soutien** pour les moments difficiles (SOS, cercle de confiance)
+- **Briser les tabous** autour du post-partum et de la parentalité
+- **Construire des communautés** locales bienveillantes et solidaires
 
 ---
 
-## 👩‍💻 Auteure
+## 💡 Différenciation
 
-**Pauline Taillemite**  
-📧 p.taillemite@gmail.com  
-🔗 [GitHub](https://github.com/paulinetaillemite2)
+- **vs May** : May = contenu + messagerie sage-femme | MamaVillage = communauté locale + entraide concrète + annuaire de professionnels de santé (gynécologues, sages-femmes, médecins)
+- **vs Facebook Groupes** : Géolocalisation précise + système d'entraide structuré + sécurité renforcée + focus santé mentale + annuaire de professionnels de santé (gynécologues, sages-femmes, médecins)
+- **vs Meetup** : 100% dédié parentalité + profils détaillés + matching intelligent + dimension entraide quotidienne + annuaire de professionnels de santé (gynécologues, sages-femmes, médecins)
 
 ---
 
-## 📝 License
-
-Projet éducatif - RNCP 6/7
-
+*MamaVillage transforme ton quartier en village bienveillant, où chaque parent peut trouver soutien, entraide et amitié à deux pas de chez soi. 💜🏘️*

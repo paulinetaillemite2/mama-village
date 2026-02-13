@@ -1,0 +1,31 @@
+/ Section Communauté
+%section.relative
+  / Partie texte avec fond dark brown
+  .bg-deep-mocha.relative.z-0
+    .max-w-4xl.mx-auto.px-lg.py-16.md:py-24
+      / Texte principal
+      .mb-8.text-center
+        %p.font-playfair.text-h3-playfair-semibold-mobile.md:text-h3-playfair-semibold-desktop.text-background.mb-4
+          MamaVillage, c'est 
+          %span.font-polysans.text-h3-polysans-bulky-mobile.md:text-h3-polysans-bulky-desktop ton village de parents
+          %span  près de chez toi. Connectes-toi avec des mamans proches, échange, aide et participe aux événements locaux. Trouve aussi des 
+          %span.font-polysans.text-h3-polysans-bulky-mobile.md:text-h3-polysans-bulky-desktop professionnels
+          %span  de confiance qui ont signé notre charte de bienveillance.
+      
+      / Slogan
+      .mb-12.text-center
+        %p.font-polysans.text-h2-polysans-mobile.md:text-h2-polysans-desktop.text-background
+          Parce que le post-partum, on ne le vit pas seule.
+  
+  / Partie beige en dessous
+  .bg-background.relative.z-0
+    .py-16.md:py-24
+  
+  / Images en z-10 (chevauchent les deux parties, sans fond)
+  .relative.z-10.-mt-50.md:-mt-80
+    .max-w-5xl.mx-auto
+      / Image mobile
+      = image_tag "pictures-mobile.png", alt: "Communauté de parents MamaVillage", class: "w-full h-auto object-contain block md:hidden"
+      / Image desktop
+      = image_tag "pictures.png", alt: "Communauté de parents MamaVillage", class: "w-full h-auto object-contain hidden md:block"
+
